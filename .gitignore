@@ -1,0 +1,16 @@
+# Helm
+*.tgz
+charts/
+
+# ArgoCD
+.argocd-source-*.yaml
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+.claude/settings.local.json

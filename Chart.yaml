@@ -1,0 +1,14 @@
+apiVersion: v2
+name: navidrome
+description: A Helm chart for Navidrome, a modern music server and streamer compatible with Subsonic/Airsonic
+
+type: application
+
+version: 0.1.0
+appVersion: "0.61.2"
+
+home: https://www.navidrome.org
+sources:
+  - https://github.com/navidrome/navidrome
+maintainers:
+  - name: yuez
